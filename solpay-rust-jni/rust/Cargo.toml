@@ -1,0 +1,29 @@
+[package]
+name = "solpay_rust_core"
+version = "0.1.0"
+edition = "2021"
+description = "Rust JNI cryptographic core for Sol Pay: RFC 8032 Ed25519 Solana signing, Durable Nonce legacy transaction serialization, PBKDF2-HMAC-SHA256 + AES-256-GCM vault encryption."
+
+[lib]
+name = "solpay_rust_core"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+aes-gcm = "0.10"
+base64 = "0.22"
+bs58 = "0.5"
+ed25519-dalek = { version = "2.1", features = ["rand_core", "zeroize"] }
+hmac = "0.12"
+jni = "0.21"
+pbkdf2 = { version = "0.12", features = ["hmac"] }
+rand = "0.8"
+sha2 = "0.10"
+subtle = "2.6"
+zeroize = { version = "1.8", features = ["derive"] }
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = "symbols"
+panic = "abort"

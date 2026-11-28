@@ -1,0 +1,10 @@
+target/
+node_modules/
+test-ledger/
+*.key
+*.json
+!.env.example
+.anchor/
+dist/
+build/
+.DS_Store

@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Sol Pay</string>
+    <string name="badge_devnet">DEVNET</string>
+    <string name="status_online">ONLINE</string>
+    <string name="status_offline">OFFLINE MODE</string>
+    <string name="vault_locked">Vault Locked</string>
+    <string name="vault_unlocked">Vault Unlocked</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_activity">Activity</string>
+    <string name="nav_more">More</string>
+    <string name="action_deposit">Deposit</string>
+    <string name="action_send">Send</string>
+    <string name="action_receive">Receive</string>
+    <string name="action_withdraw">Withdraw</string>
+</resources>

@@ -1,0 +1,5 @@
+[workspace]
+members = [
+    "programs/sol_pay_escrow"
+]
+resolver = "2"
